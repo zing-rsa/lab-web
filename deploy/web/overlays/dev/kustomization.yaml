@@ -7,7 +7,7 @@ resources:
 - networkpolicy.yaml
 images:
 - name: ghcr.io/zing-rsa/lab-web
-  newTag: 35e0956e789c0648bbee460f91a2fdbb0b21de66
+  newTag: 324abaa695516da01ab97a60397aefc7f4009790
 patches:
 - patch: |-
     - op: add
