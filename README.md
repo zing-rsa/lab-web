@@ -15,3 +15,8 @@ bun dev            # http://localhost:3000
 bun run build      # standalone production build
 bun run lint
 ```
+
+# deployments
+
+`Dev`: Push to main
+`Prod`: Cut a new github release

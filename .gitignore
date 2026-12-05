@@ -24,3 +24,6 @@ yarn-error.log*
 *.tsbuildinfo
 
 lab-diagram.svg
+
+# tool binary dropped in the checkout by the lab repo's deploy workflow
+/kustomize

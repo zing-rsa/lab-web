@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1
 
 # ---- deps: install with bun (lockfile-faithful) ----
-FROM oven/bun:1.3.10 AS deps
+FROM oven/bun:1.4.5 AS deps
 WORKDIR /app
 COPY package.json bun.lock ./
 RUN bun install --frozen-lockfile
@@ -27,10 +27,11 @@ ENV HOSTNAME=0.0.0.0
 # Pull Debian security patches the base image hasn't picked up yet.
 RUN apt-get update && apt-get upgrade -y && rm -rf /var/lib/apt/lists/*
 
-# The standalone server runs with `node` only — strip npm/npx/corepack to shrink
+# The standalone server runs with `node` only — strip npm/npx/corepack/yarn to shrink
 # the attack surface and image size.
 RUN rm -rf /usr/local/lib/node_modules/npm /usr/local/bin/npm /usr/local/bin/npx \
-    /usr/local/lib/node_modules/corepack /usr/local/bin/corepack
+    /usr/local/lib/node_modules/corepack /usr/local/bin/corepack \
+    /opt/yarn-v* /usr/local/bin/yarn /usr/local/bin/yarnpkg
 
 RUN chown node:node /app
 USER node

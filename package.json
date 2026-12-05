@@ -12,7 +12,7 @@
   },
   "dependencies": {
     "@xyflow/react": "12.8.6",
-    "next": "16.3.8",
+    "next": "16.4.6",
     "react": "19.2.7",
     "react-dom": "19.2.7",
     "uplot": "1.6.32"
@@ -25,11 +25,11 @@
     "tailwindcss": "3.4.17",
     "postcss": "8.5.29",
     "autoprefixer": "10.5.2",
-    "eslint": "9.39.4",
-    "eslint-config-next": "16.2.10"
+    "eslint": "9.39.5",
+    "eslint-config-next": "16.4.6"
   },
   "overrides": {
     "postcss": "8.5.29",
-    "sharp": "0.35.5"
+    "sharp": "0.35.6"
   }
 }
