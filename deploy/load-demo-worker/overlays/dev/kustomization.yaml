@@ -10,4 +10,4 @@ patches:
 - path: patch-env.yaml
 images:
 - name: ghcr.io/zing-rsa/load-demo-worker
-  newTag: 514d1684249dcb532ae140b6153fbd801b14792f
+  newTag: 324abaa695516da01ab97a60397aefc7f4009790
